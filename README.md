@@ -1,16 +1,29 @@
-## Hi there 👋
+# Merhaba, ben İrem Karayaka! 👋
 
-<!--
-**iremkarayaka/iremkarayaka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 İstanbul Gelişim Üniversitesi Bilgisayar Mühendisliği öğrencisiyim.
 
-Here are some ideas to get you started:
+Yazılım geliştirme, backend teknolojileri, yapay zekâ ve veri bilimi alanlarına ilgi duyuyorum. Bu alanlarda kendimi geliştirmek için projeler üretiyor ve yeni teknolojiler öğreniyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hakkımda
+- 🌱 Programlama ve yazılım geliştirme becerilerimi geliştiriyorum.
+- 💻 Python ve nesne yönelimli programlama (OOP) üzerine projeler yapıyorum.
+- 📚 SQL öğreniyor, backend geliştirme alanında kendimi geliştiriyorum.
+- 🎯 Teknik becerilerimi gerçek projelerde geliştirebileceğim staj fırsatlarıyla ilgileniyorum.
+
+## Teknik Beceriler
+- **Programlama Dilleri:** Python, Java, C, C++
+- **Backend:** FastAPI (Temel seviye)
+- **Konular:** Nesne Yönelimli Programlama (OOP), JSON
+- **Araçlar:** Git, GitHub, Visual Studio Code
+
+## Projeler
+
+### Drone Yönetim Sistemi
+Python ile nesne yönelimli programlama (OOP) prensipleri kullanılarak geliştirilmiş, JSON tabanlı veri saklama özelliğine sahip drone yönetim uygulaması.
+
+🔗 [Projeyi İncele](https://github.com/iremkarayaka/drone-management-system)
+
+## İletişim
+📧 E-posta: iremkarayaka73@gmail.com
+
+🔗 [LinkedIn Profilim](https://www.linkedin.com/in/irem-karayaka/)
